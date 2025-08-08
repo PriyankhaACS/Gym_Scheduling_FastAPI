@@ -15,7 +15,7 @@ class User(Base):
 
     training_plans = relationship("Training_Plans", back_populates="owner")
     training_units = relationship("Training_Units", back_populates="owner")
-    exercises = relationship("Exercises", backpopulates="owner")
+    exercises = relationship("Exercises", back_populates="owner")
 
 
 class Exercises(Base):
